@@ -1,0 +1,34 @@
+{
+    "name": "n8n-nodes-alerthub",
+    "version": "0.1.2",
+    "description": "Custom n8n node for Alerthub",
+    "keywords": [
+        "n8n-community-node-package"
+    ],
+    "license": "MIT",
+    "author": {
+        "name": "AlertHub",
+        "email": "info@thealerthub.com"
+    },
+    "repository": {
+        "type": "git",
+        "url": "https://github.com/pericodes/n8n-nodes-alerthub.git"
+    },
+    "main": "index.js",
+    "scripts": {
+        "build": "tsc",
+        "dev": "tsc --watch",
+        "lint": "tslint -p tsconfig.json -c tslint.json"
+    },
+    "n8n": {
+        "nodes": [
+            "dist/nodes/AlertHub/AlertHub.node.js"
+        ]
+    },
+    "devDependencies": {
+        "@types/node": "^20.10.4",
+        "n8n-workflow": "*",
+        "n8n-core": "*",
+        "typescript": "^5.3.3"
+    }
+}
